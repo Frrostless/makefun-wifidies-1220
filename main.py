@@ -7,9 +7,9 @@ backup plan for when the Wi-Fi dies completely, to /output/entry.txt.
 import os
 
 LINE = (
-    "When the Wi-Fi dies, I dig out my childhood Game Boy, discover "
-    "the batteries still work, and lose three hours to a save file "
-    "older than my marriage."
+    "When the Wi-Fi dies, my kids suddenly remember they own 300 "
+    "board games, and by bedtime I have lost at all of them and owe "
+    "the youngest a pony."
 )
 
 
